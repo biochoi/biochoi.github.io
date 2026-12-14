@@ -455,6 +455,13 @@ latest_posts:
       transition: none;
     }
   }
+
+  @media (max-width: 767.98px) {
+    .home-brand > img {
+      color-scheme: only light;
+      background: #fff linear-gradient(#fff, #fff) !important;
+    }
+  }
 </style>
 
 <div markdown="0" class="bm-lead">
